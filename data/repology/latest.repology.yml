@@ -113,6 +113,18 @@
     - eric@ericb.me
   licenses:
     - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: conftest
+  visiblename: conftest
+  version: 0.71.0
+  origversion: null
+  status: outdated
+  summary: Write tests against structured configuration data
+  maintainers:
+    - hello+nixpkgs@j-k.io
+    - eric@ericb.me
+  licenses:
+    - Apache-2.0
 - repo: nix_unstable
   srcname: conftest
   visiblename: conftest
