@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,309 · **Forks**: 374 · **Open issues**: 382 · **Contributors**: 146
+- **Stars**: 3,311 · **Forks**: 375 · **Open issues**: 382 · **Contributors**: 146
 
 ## Totals (cumulative)
 
-- **Releases**: 102 · **Merged PRs**: 883 · **Open PRs**: 20 · **Closed issues**: 354 · **Open issues**: 28 · **Commits**: 1336
+- **Releases**: 102 · **Merged PRs**: 883 · **Open PRs**: 21 · **Closed issues**: 354 · **Open issues**: 28 · **Commits**: 1336
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 15 | 5 | 0 | 1 | 20 |
-| last60d | 2026-10-03 | 1 | 31 | 10 | 0 | 2 | 29 |
-| 90d | 2026-09-03 | 4 | 50 | 12 | 0 | 2 | 56 |
-| last180d | 2026-06-05 | 5 | 92 | 13 | 3 | 3 | 107 |
-| 360d | 2025-12-07 | 11 | 155 | 16 | 12 | 4 | 156 |
-| last720d | 2024-12-12 | 22 | 285 | 19 | 42 | 7 | 306 |
+| 30d | 2026-11-04 | 0 | 15 | 6 | 0 | 1 | 20 |
+| last60d | 2026-10-05 | 1 | 28 | 11 | 0 | 2 | 29 |
+| 90d | 2026-09-05 | 4 | 49 | 13 | 0 | 2 | 56 |
+| last180d | 2026-06-07 | 5 | 92 | 14 | 3 | 3 | 107 |
+| 360d | 2025-12-09 | 11 | 151 | 17 | 12 | 4 | 156 |
+| last720d | 2024-12-14 | 22 | 284 | 20 | 42 | 7 | 306 |
 
 ## Release assets
 
@@ -95,6 +95,16 @@ Lowest-scoring checks:
 | [conftest_0.71.1_Windows_x86_64.zip](https://github.com/open-policy-agent/conftest/releases/download/v0.71.1/conftest_0.71.1_Windows_x86_64.zip) | 22.4 MiB | `native/win/x64` |
 | [conftest_0.71.1_Windows_x86_64.zip.sbom.json](https://github.com/open-policy-agent/conftest/releases/download/v0.71.1/conftest_0.71.1_Windows_x86_64.zip.sbom.json) | 259.4 KiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **17** distros on [repology.org](https://repology.org/project/conftest). **6** are ✅ on the latest upstream release, **10** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.71.1` | ✅ latest |
+| Nix unstable | `0.71.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `0.71.1` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for conftest lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `conftest` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -104,4 +114,4 @@ Install metadata for conftest lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T23:21:06Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:44:15Z._
