@@ -14,11 +14,11 @@ x install conftest
 
 ## Code insight
 
-Total: **14,151** lines of code across **243** files in the top 5 languages.
+Total: **14,204** lines of code across **243** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 11,451 | 678 | 1,786 | 113 |
+| Go | 11,504 | 684 | 1,794 | 113 |
 | OpenPolicyAgent | 1,245 | 68 | 271 | 84 |
 | Yaml | 481 | 2 | 5 | 33 |
 | Sh | 181 | 27 | 40 | 4 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.71.1` (2026-10-06)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-06
 - **Assets in release**: 25
 
 ## Popularity
 
-- **Stars**: 3,312 · **Forks**: 375 · **Open issues**: 382 · **Contributors**: 146
+- **Stars**: 3,313 · **Forks**: 374 · **Open issues**: 382 · **Contributors**: 146
 
 ## Totals (cumulative)
 
-- **Releases**: 102 · **Merged PRs**: 884 · **Open PRs**: 20 · **Closed issues**: 354 · **Open issues**: 28 · **Commits**: 1337
+- **Releases**: 102 · **Merged PRs**: 885 · **Open PRs**: 20 · **Closed issues**: 354 · **Open issues**: 28 · **Commits**: 1338
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 15 | 5 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 0 | 29 | 10 | 0 | 2 | 0 |
-| 90d | 2026-09-07 | 4 | 47 | 12 | 0 | 2 | 0 |
-| last180d | 2026-06-09 | 5 | 92 | 13 | 3 | 3 | 0 |
-| 360d | 2025-12-11 | 11 | 150 | 16 | 12 | 3 | 0 |
-| last720d | 2024-12-16 | 22 | 285 | 19 | 42 | 7 | 307 |
+| 30d | 2026-11-08 | 0 | 15 | 6 | 0 | 0 | 15 |
+| last60d | 2026-10-09 | 0 | 29 | 7 | 0 | 2 | 30 |
+| 90d | 2026-09-09 | 4 | 47 | 12 | 0 | 2 | 47 |
+| last180d | 2026-06-11 | 5 | 92 | 13 | 2 | 3 | 96 |
+| 360d | 2025-12-13 | 11 | 151 | 16 | 12 | 3 | 155 |
+| last720d | 2024-12-18 | 22 | 286 | 19 | 42 | 7 | 305 |
 
 ## Release assets
 
@@ -95,16 +95,6 @@ Lowest-scoring checks:
 | [conftest_0.71.1_Windows_x86_64.zip](https://github.com/open-policy-agent/conftest/releases/download/v0.71.1/conftest_0.71.1_Windows_x86_64.zip) | 22.4 MiB | `native/win/x64` |
 | [conftest_0.71.1_Windows_x86_64.zip.sbom.json](https://github.com/open-policy-agent/conftest/releases/download/v0.71.1/conftest_0.71.1_Windows_x86_64.zip.sbom.json) | 259.4 KiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **17** distros on [repology.org](https://repology.org/project/conftest). **6** are ✅ on the latest upstream release, **10** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.71.1` | ✅ latest |
-| Nix unstable | `0.71.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `0.71.1` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for conftest lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `conftest` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -114,4 +104,4 @@ Install metadata for conftest lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:34:21Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:50:19Z._
