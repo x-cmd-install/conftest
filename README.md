@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.71.1` (2026-10-06)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-15
 - **Assets in release**: 25
 
 ## Popularity
 
-- **Stars**: 3,317 · **Forks**: 372 · **Open issues**: 382 · **Contributors**: 146
+- **Stars**: 3,319 · **Forks**: 375 · **Open issues**: 383 · **Contributors**: 146
 
 ## Totals (cumulative)
 
-- **Releases**: 102 · **Merged PRs**: 887 · **Open PRs**: 19 · **Closed issues**: 354 · **Open issues**: 28 · **Commits**: 1340
+- **Releases**: 102 · **Merged PRs**: 890 · **Open PRs**: 20 · **Closed issues**: 354 · **Open issues**: 29 · **Commits**: 1343
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 14 | 4 | 0 | 0 | 13 |
-| last60d | 2026-10-15 | 0 | 29 | 6 | 0 | 2 | 30 |
-| 90d | 2026-09-15 | 3 | 45 | 10 | 0 | 2 | 45 |
-| last180d | 2026-06-17 | 5 | 91 | 12 | 2 | 3 | 95 |
-| 360d | 2025-12-19 | 11 | 150 | 15 | 12 | 3 | 152 |
-| last720d | 2024-12-24 | 22 | 288 | 18 | 41 | 7 | 307 |
+| 30d | 2026-11-15 | 0 | 17 | 5 | 0 | 1 | 16 |
+| last60d | 2026-10-16 | 0 | 32 | 7 | 0 | 3 | 33 |
+| 90d | 2026-09-16 | 3 | 48 | 11 | 0 | 3 | 48 |
+| last180d | 2026-06-18 | 5 | 93 | 13 | 2 | 4 | 98 |
+| 360d | 2025-12-20 | 11 | 153 | 16 | 12 | 4 | 155 |
+| last720d | 2024-12-25 | 22 | 291 | 19 | 41 | 8 | 310 |
 
 ## Release assets
 
@@ -104,4 +104,4 @@ Install metadata for conftest lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T16:08:49Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:52:52Z._
