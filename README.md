@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 5 | 21 | 0 | 2 | 8 |
-| last60d | 2026-11-02 | 0 | 22 | 24 | 0 | 3 | 28 |
-| 90d | 2026-10-03 | 1 | 39 | 28 | 0 | 4 | 40 |
-| last180d | 2026-07-05 | 5 | 87 | 31 | 2 | 5 | 95 |
-| 360d | 2026-01-06 | 10 | 150 | 34 | 10 | 5 | 151 |
-| last720d | 2025-01-11 | 22 | 292 | 37 | 41 | 9 | 309 |
+| 30d | 2026-12-03 | 0 | 5 | 21 | 0 | 2 | 8 |
+| last60d | 2026-11-03 | 0 | 22 | 24 | 0 | 3 | 28 |
+| 90d | 2026-10-04 | 1 | 38 | 28 | 0 | 4 | 40 |
+| last180d | 2026-07-06 | 5 | 86 | 31 | 2 | 5 | 95 |
+| 360d | 2026-01-07 | 10 | 150 | 34 | 10 | 5 | 151 |
+| last720d | 2025-01-12 | 22 | 292 | 37 | 41 | 8 | 309 |
 
 ## Release assets
 
@@ -95,6 +95,16 @@ Lowest-scoring checks:
 | [conftest_0.71.1_Windows_x86_64.zip](https://github.com/open-policy-agent/conftest/releases/download/v0.71.1/conftest_0.71.1_Windows_x86_64.zip) | 22.4 MiB | `native/win/x64` |
 | [conftest_0.71.1_Windows_x86_64.zip.sbom.json](https://github.com/open-policy-agent/conftest/releases/download/v0.71.1/conftest_0.71.1_Windows_x86_64.zip.sbom.json) | 259.4 KiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **19** distros on [repology.org](https://repology.org/project/conftest). **8** are ✅ on the latest upstream release, **10** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.71.1` | ✅ latest |
+| Nix unstable | `0.71.1` | ✅ latest |
+| openSUSE Tumbleweed | `0.71.1` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for conftest lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `conftest` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -104,4 +114,4 @@ Install metadata for conftest lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:40:05Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:11:56Z._
